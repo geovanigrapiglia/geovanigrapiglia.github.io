@@ -12,14 +12,14 @@
    IDEA: the title page of a journal offprint — name, affiliation, abstract.
    PICTURE: the portrait, framed, beside the name and contact block.
    COLOUR and TYPE: white paper, near-black ink, one deep blue for links; Source Serif 4 + Source Sans 3.
-   LAYOUT: single 760px column; header with photo, then Courses, then Publications by year. */
+   LAYOUT: single 1140px column; header with photo, then Courses, then Publications by year. */
 :root{color-scheme:light dark;--bg:light-dark(#ffffff,#15171a);--ink:light-dark(#1b1c1e,#e7e6e3);--mute:light-dark(#5d6168,#a3a7ad);--rule:light-dark(#e3e3e0,#2c2f34);--link:light-dark(#1f4e8c,#8db4ea);--chip:light-dark(#f2f4f7,#1f2328)}
 :root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
 *{box-sizing:border-box;min-width:0}
 body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 "Source Serif 4",Georgia,serif;overflow-x:clip}
 a{color:var(--link);text-decoration:none}a:hover{text-decoration:underline}
 a:focus-visible{outline:2px solid var(--link);outline-offset:2px;border-radius:3px}
-main{max-width:760px;margin:0 auto;padding:clamp(28px,6vw,72px) max(5vw,18px) 48px}
+main{max-width:1140px;margin:0 auto;padding:clamp(28px,6vw,72px) max(5vw,18px) 48px}
 h2{font-size:28px;line-height:1.1;font-weight:600;margin:56px 0 18px;padding-bottom:10px;border-bottom:1px solid var(--rule)}
 .sans{font-family:"Source Sans 3",system-ui,sans-serif}
 .note{font:13px/1.4 "Source Sans 3",system-ui,sans-serif;color:var(--mute);margin:0 0 20px}
@@ -40,7 +40,7 @@ h2{font-size:28px;line-height:1.1;font-weight:600;margin:56px 0 18px;padding-bot
 .links a:hover{background:var(--chip);text-decoration:none}
 .contact{display:grid;grid-template-columns:auto minmax(0,1fr);gap:2px 14px;margin:0;font:15px/1.5 "Source Sans 3",system-ui,sans-serif}
 .contact dt{font-weight:600}.contact dd{margin:0;overflow-wrap:anywhere}
-.bio{margin-top:28px}.bio p{margin:0 0 14px}
+.bio{margin-top:28px}.bio p{margin:0 0 14px;text-align:justify;hyphens:auto}
 @media(max-width:600px){.hero{grid-template-columns:1fr}.photo{width:160px}.hero h1{font-size:min(34px,7.6vw)}}
 </style>
 <header class="hero">
@@ -53,6 +53,7 @@ h2{font-size:28px;line-height:1.1;font-weight:600;margin:56px 0 18px;padding-bot
     <ul class="links">
       <li><a href="https://scholar.google.com/citations?user=PwH5lDEAAAAJ&amp;hl=en">Google Scholar</a></li>
       <li><a href="https://github.com/geovanigrapiglia">GitHub</a></li>
+      <li><a href="https://www.researchgate.net/profile/Geovani-Grapiglia">ResearchGate</a></li>
     </ul>
     <dl class="contact">
       <dt>Office</dt><dd>Euler building, L4.05.01<br>Avenue Georges Lemaître 4-6, 1348 Louvain-la-Neuve</dd>
@@ -133,7 +134,7 @@ const courses = [
 
 /* ---- Edit your online talks here (pt:true marks talks in Portuguese) ---- */
 const talks = [
-  {title:"Recent advances on derivative-free optimization", event:"Seminar, PESC/COPPE, Universidade Federal do Rio de Janeiro", date:"2024", url:"https://www.youtube.com/watch?v=g49JZGrr3U4", pt:true},
+  {title:"Recent advances on derivative-free optimization", event:"Seminar, PESC/COPPE, Universidade Federal do Rio de Janeiro", date:"March 2024", url:"https://www.youtube.com/watch?v=g49JZGrr3U4", pt:true},
   {title:"Quadratic regularization methods with finite-difference gradient approximations", event:"One World Optimization Seminar", date:"January 2022", url:"https://www.youtube.com/watch?v=aruq4Thc8yA", pt:false},
   {title:"Para onde a matemática pode te levar", event:"Olimpíada de Matemática dos Institutos Federais (OMIF 2021)", date:"October 2021", url:"https://www.youtube.com/watch?v=ZMcEO24nS4g", pt:true},
   {title:"On the complexity of an augmented Lagrangian method for nonconvex optimization", event:"WebJME – Webinar of Young Researchers in Mathematics and Statistics", date:"November 2020", url:"https://www.youtube.com/watch?v=Zeh4ootFUTk", pt:true}
