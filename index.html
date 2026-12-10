@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Geovani N. Grapiglia</title>
+<meta name="claude:search" content="A one-page academic homepage for an optimization researcher at UCLouvain. It shows a photo with name, position, contact and a short bio, then a list of courses taught, then publications with links to the journal version, the arXiv or Optimization Online preprint and the code. Clean white page with serif text, similar to a personal faculty website for GitHub Pages.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;1,8..60,400&family=Source+Sans+3:wght@400;600&display=swap" rel="stylesheet">
+<style>
+/* VOICE: quiet, formal, a faculty homepage that reads like a well-set CV.
+   IDEA: the title page of a journal offprint — name, affiliation, abstract.
+   PICTURE: the portrait, framed, beside the name and contact block.
+   COLOUR and TYPE: white paper, near-black ink, one deep blue for links; Source Serif 4 + Source Sans 3.
+   LAYOUT: single 760px column; header with photo, then Courses, then Publications by year. */
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#15171a);--ink:light-dark(#1b1c1e,#e7e6e3);--mute:light-dark(#5d6168,#a3a7ad);--rule:light-dark(#e3e3e0,#2c2f34);--link:light-dark(#1f4e8c,#8db4ea);--chip:light-dark(#f2f4f7,#1f2328)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 "Source Serif 4",Georgia,serif;overflow-x:clip}
+a{color:var(--link);text-decoration:none}a:hover{text-decoration:underline}
+a:focus-visible{outline:2px solid var(--link);outline-offset:2px;border-radius:3px}
+main{max-width:760px;margin:0 auto;padding:clamp(28px,6vw,72px) max(5vw,18px) 48px}
+h2{font-size:28px;line-height:1.1;font-weight:600;margin:56px 0 18px;padding-bottom:10px;border-bottom:1px solid var(--rule)}
+.sans{font-family:"Source Sans 3",system-ui,sans-serif}
+.note{font:13px/1.4 "Source Sans 3",system-ui,sans-serif;color:var(--mute);margin:0 0 20px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<main>
+
+<style>
+.hero{display:grid;grid-template-columns:200px minmax(0,1fr);gap:clamp(20px,4vw,40px);align-items:start}
+.photo{width:200px;aspect-ratio:4/5;border-radius:6px;overflow:hidden;background:var(--chip)}
+.photo img,.photo svg{width:100%;height:100%;object-fit:cover;display:block}
+.hero h1{font-size:clamp(26px,4.2vw,40px);line-height:1.05;font-weight:600;margin:0 0 6px;white-space:nowrap}
+.role{margin:0 0 16px;color:var(--mute)}
+.links{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 18px;padding:0;list-style:none}
+.links a{display:inline-flex;align-items:center;min-height:36px;padding:4px 12px;border:1px solid var(--rule);border-radius:999px;font:15px "Source Sans 3",system-ui,sans-serif}
+.links a:hover{background:var(--chip);text-decoration:none}
+.contact{display:grid;grid-template-columns:auto minmax(0,1fr);gap:2px 14px;margin:0;font:15px/1.5 "Source Sans 3",system-ui,sans-serif}
+.contact dt{font-weight:600}.contact dd{margin:0;overflow-wrap:anywhere}
+.bio{margin-top:28px}.bio p{margin:0 0 14px}
+@media(max-width:600px){.hero{grid-template-columns:1fr}.photo{width:160px}.hero h1{font-size:min(34px,7.6vw)}}
+</style>
+<header class="hero">
+  <div class="photo">
+    <img src="photo.jpg" alt="Portrait of Geovani Nunes Grapiglia" width="200" height="250">
+  </div>
+  <div>
+    <h1>Geovani Nunes Grapiglia</h1>
+    <p class="role">Chargé de cours<br>Department of Applied Mathematics (INMA/ICTEAM)<br>Université catholique de Louvain, Belgium</p>
+    <ul class="links">
+      <li><a href="https://scholar.google.com/citations?user=PwH5lDEAAAAJ&amp;hl=en">Google Scholar</a></li>
+      <li><a href="https://github.com/geovanigrapiglia">GitHub</a></li>
+    </ul>
+    <dl class="contact">
+      <dt>Office</dt><dd>Euler building, L4.05.01<br>Avenue Georges Lemaître 4-6, 1348 Louvain-la-Neuve</dd>
+      <dt>Email</dt><dd>geovani.grapiglia@uclouvain.be</dd>
+    </dl>
+  </div>
+</header>
+<section class="bio">
+  <p>I received my PhD in Mathematics in 2014 from the Universidade Federal do Paraná (UFPR) in Curitiba, Brazil, advised by Jinyun Yuan and <a href="http://lsec.cc.ac.cn/~yyx/">Ya-xiang Yuan</a>. After a postdoctoral position at UFPR, I joined its Department of Mathematics as an Assistant Professor in 2015, and became tenured in 2018. In 2019, I spent a year as a postdoctoral researcher in the group of Yurii Nesterov at UCLouvain. In 2021, I joined UCLouvain as Chargé de cours in the Department of Applied Mathematics.</p>
+  <p>I design, analyze and implement iterative methods for convex and nonconvex optimization, focusing on adaptive algorithms with strong worst-case complexity guarantees. My main topics are derivative-free optimization, high-order (tensor) and regularized Newton methods, nonmonotone line-search and trust-region methods.</p>
+  <p>I serve on the editorial boards of <a href="https://pubsonline.informs.org/page/moor/editorial-board"><i>Mathematics of Operations Research</i></a>, <a href="https://www.springer.com/journal/10589/editors"><i>Computational Optimization and Applications</i></a> and <a href="https://link.springer.com/journal/40314/editorial-board"><i>Computational &amp; Applied Mathematics</i></a>.</p>
+</section>
+
+<style>
+.courses{list-style:none;margin:0;padding:0}
+.courses li{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:4px 16px;padding:12px 0;border-bottom:1px solid var(--rule)}
+.courses li:last-child{border-bottom:0}
+.c-title{font-weight:600}
+.c-code{font:600 14px "Source Sans 3",system-ui,sans-serif;color:var(--mute);margin-right:10px;white-space:nowrap}
+.c-meta{grid-column:1/-1;color:var(--mute);font:15px "Source Sans 3",system-ui,sans-serif}
+.c-term{font:15px "Source Sans 3",system-ui,sans-serif;color:var(--mute);white-space:nowrap}
+</style>
+<section id="teaching">
+  <h2>Teaching</h2>
+  <ul class="courses" id="courses"></ul>
+</section>
+
+<style>
+.talks{list-style:none;margin:0;padding:0}
+.talks li{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:2px 16px;padding:12px 0;border-bottom:1px solid var(--rule)}
+.talks li:last-child{border-bottom:0}
+.t-title{font-weight:600}
+.t-meta{grid-column:1/-1;color:var(--mute);font:15px "Source Sans 3",system-ui,sans-serif}
+.t-date{font:15px "Source Sans 3",system-ui,sans-serif;color:var(--mute);white-space:nowrap}
+.lang{display:inline-block;margin-left:8px;padding:1px 8px;border-radius:999px;background:var(--chip);font:600 12px/1.6 "Source Sans 3",system-ui,sans-serif;color:var(--mute);vertical-align:2px}
+</style>
+<section id="talks">
+  <h2>Online Talks</h2>
+  <ul class="talks" id="talks-list"></ul>
+</section>
+
+<style>
+.yr{font:600 20px/1.2 "Source Serif 4",Georgia,serif;margin:28px 0 4px}
+.pubs+.yr{margin-top:36px}
+.pubs{margin:0;padding:0 0 0 2.6em}
+.pubs.bullets{list-style:disc}
+.pubs.bullets li::marker{color:var(--mute)}
+.pubs li::marker{font:600 15px "Source Sans 3",system-ui,sans-serif;color:var(--mute)}
+.pubs li{padding:10px 0 12px}
+.p-title{font-weight:600}
+.p-auth{display:block}
+.p-venue{display:block;font-style:italic;color:var(--mute)}
+.p-links{display:flex;flex-wrap:wrap;gap:6px;margin-top:6px}
+.p-links a{font:14px "Source Sans 3",system-ui,sans-serif;padding:2px 10px;min-height:28px;display:inline-flex;align-items:center;border-radius:4px;background:var(--chip)}
+.p-links a:hover{text-decoration:none;outline:1px solid var(--link)}
+footer{margin-top:56px;padding-top:14px;border-top:1px solid var(--rule);font:13px "Source Sans 3",system-ui,sans-serif;color:var(--mute)}
+</style>
+<section id="publications">
+  <h2>Publications</h2>
+  <div id="pubs"></div>
+</section>
+
+<footer>Last updated: December 2026</footer>
+</main>
+
+<script>
+{
+/* ---- Edit your courses here ----
+   Example: {title:"Nonlinear Optimization", level:"Master in Applied Mathematics", term:"2026–2027", url:"https://..."} */
+const courses = [
+  {code:"LINMA2450", title:"Combinatorial optimization", level:"Master in Mathematical Engineering · Louvain-la-Neuve", term:"2026–2027 · Q1", url:"https://uclouvain.be/en-cours-2026-linma2450"},
+  {code:"LINMA2471", title:"Optimization models and methods II", level:"Master in Mathematical Engineering · Louvain-la-Neuve", term:"2026–2027 · Q1", url:"https://uclouvain.be/en-cours-2026-linma2471"},
+  {code:"LSINC1111", title:"Analyse", level:"Bachelor in Computer Science · Charleroi", term:"2026–2027 · Q1", url:"https://uclouvain.be/cours-2026-lsinc1111"},
+  {code:"LINMA2460", title:"Optimization: Nonlinear programming", level:"Master in Mathematical Engineering · Louvain-la-Neuve", term:"2026–2027 · Q2", url:"https://uclouvain.be/en-cours-2026-linma2460"},
+  {code:"LINMA2474", title:"High-dimensional data analysis and optimization", level:"Master in Mathematical Engineering · Louvain-la-Neuve", term:"2026–2027 · Q2", url:"https://uclouvain.be/en-cours-2026-linma2474"},
+  {code:"LSINC1112", title:"Algèbre", level:"Bachelor in Computer Science · Charleroi", term:"2026–2027 · Q2", url:"https://uclouvain.be/cours-2026-lsinc1112"}
+];
+
+/* ---- Edit your online talks here (pt:true marks talks in Portuguese) ---- */
+const talks = [
+  {title:"Recent advances on derivative-free optimization", event:"Seminar, PESC/COPPE, Universidade Federal do Rio de Janeiro", date:"2024", url:"https://www.youtube.com/watch?v=g49JZGrr3U4", pt:true},
+  {title:"Quadratic regularization methods with finite-difference gradient approximations", event:"One World Optimization Seminar", date:"January 2022", url:"https://www.youtube.com/watch?v=aruq4Thc8yA", pt:false},
+  {title:"Para onde a matemática pode te levar", event:"Olimpíada de Matemática dos Institutos Federais (OMIF 2021)", date:"October 2021", url:"https://www.youtube.com/watch?v=ZMcEO24nS4g", pt:true},
+  {title:"On the complexity of an augmented Lagrangian method for nonconvex optimization", event:"WebJME – Webinar of Young Researchers in Mathematics and Statistics", date:"November 2020", url:"https://www.youtube.com/watch?v=Zeh4ootFUTk", pt:true}
+];
+
+/* ---- Edit your publications here ----
+   type: "preprint" or "journal"; papers appear in the order listed.
+   Arguments: type, title, authors, venue, journal URL, arXiv URL, Optimization Online URL, code URL.
+   Leave a URL "" to hide that button. */
+const P = (type, title, authors, venue, journal="", arxiv="", oo="", code="") => ({type,title,authors,venue,journal,arxiv,oo,code});
+const papers = [
+  P("preprint","Robust sparse identification of nonlinear dynamics via least trimmed squares","F. Amaral, G.N. Grapiglia, C.M. Oishi","Preprint (2026)","","https://arxiv.org/abs/2606.28584","","https://github.com/fabioamaral08/ILTS-SINDy"),
+  P("preprint","Stochastic three points method with an inexact oracle and its application to steady-state optimization","G.N. Grapiglia","Preprint (2026)","","","https://optimization-online.org/2026/04/stochastic-three-points-method-with-an-inexact-oracle-and-its-application-to-steady-state-optimization/","https://github.com/geovanigrapiglia/ISTP"),
+  P("preprint","Complexity of quadratic penalty methods with adaptive accuracy under a PL condition for the constraints","F. Goyens, G.N. Grapiglia","Preprint (2026)","","https://arxiv.org/abs/2601.02134","https://optimization-online.org/2025/11/complexity-of-quadratic-penalty-methods-with-adaptive-accuracy-under-a-pl-condition-for-the-constraints/","https://github.com/flgoyens/QPM"),
+  P("preprint","A finite-difference trust-region method for convexly constrained smooth optimization","D. Davar, G.N. Grapiglia","Preprint (2025)","","https://arxiv.org/abs/2510.17366","https://optimization-online.org/2025/10/a-finite-difference-trust-region-method-for-convexly-constrained-smooth-optimization/","https://github.com/danadavar/TRFD-S"),
+  P("preprint","A Riemannian AdaGrad-Norm method","G.C. Bento, G.N. Grapiglia, M.S. Louzeiro, D. Zhang","Preprint (2025)","","https://arxiv.org/abs/2509.19682","https://optimization-online.org/2025/09/a-riemannian-adagrad-norm-method/"),
+  P("preprint","Active-set Newton-MR methods for nonconvex optimization problems with bound constraints","E.G. Birgin, G.N. Grapiglia, D.S. Marcondes","Preprint (2025)","","https://arxiv.org/abs/2508.20967","https://optimization-online.org/2025/08/active-set-newton-mr-methods-for-nonconvex-optimization-problems-with-bound-constraints/","https://users.ime.usp.br/~egbirgin/sources/bgm2025-newton-mr/"),
+  P("journal","Riemannian optimization with finite-difference gradient approximations","T. Taminiau, E. Massart, G.N. Grapiglia","Journal of Optimization Theory and Applications 211, 62 (2026)","https://doi.org/10.1007/s10957-026-03160-6","https://arxiv.org/abs/2601.08751","https://optimization-online.org/2026/01/riemannian-optimization-with-finite-difference-gradient-approximations/","https://github.com/taminiaut/Extrinsic-Intrinsic-Riemannian-Finite-Difference-Method"),
+  P("journal","Subsampled trust-region methods with deterministic worst-case complexity guarantees","M.L.N. Gonçalves, G.N. Grapiglia","IMA Journal of Numerical Analysis (2026)","https://doi.org/10.1093/imanum/drag111","https://arxiv.org/abs/2507.17556","https://optimization-online.org/2025/07/sub-sampled-trust-region-methods-with-deterministic-worst-case-complexity-guarantees/"),
+  P("journal","An adaptive line-search-free multiobjective gradient method and its iteration-complexity analysis","M.L.N. Gonçalves, G.N. Grapiglia, J.G. Melo","Computational Optimization and Applications (2026)","https://doi.org/10.1007/s10589-026-00846-5","","https://optimization-online.org/2026/01/an-adaptive-line-search-free-multiobjective-gradient-method-and-its-iteration-complexity-analysis/"),
+  P("journal","On the complexity of lower-order implementations of higher-order methods","N. Doikov, G.N. Grapiglia","Mathematical Programming (2026)","https://doi.org/10.1007/s10107-026-02386-6","https://arxiv.org/abs/2510.07992","https://optimization-online.org/2025/10/on-the-complexity-of-lower-order-implementations-of-higher-order-methods/"),
+  P("journal","Enhancing finite-difference-based derivative-free optimization with machine learning","T. Taminiau, G.N. Grapiglia, E. Massart","Optimization Letters 20, 1159–1177 (2026)","https://doi.org/10.1007/s11590-026-02281-1","https://arxiv.org/abs/2502.07435","","https://github.com/taminiaut/Surrogate-Accelerated-DFO-Method"),
+  P("journal","Fully adaptive zeroth-order method for minimizing functions with compressible gradients","G.N. Grapiglia, D. McKenzie","Journal of Optimization Theory and Applications 208, 33 (2026)","https://doi.org/10.1007/s10957-025-02860-9","https://arxiv.org/abs/2501.11616","https://optimization-online.org/2025/01/fully-adaptive-zeroth-order-method-for-minimizing-functions-with-compressible-gradients/"),
+  P("journal","A non-monotone line-search method for minimizing functions with spurious local minima","Z. Aminifard, G.N. Grapiglia","Operations Research Letters 65, 107401 (2026)","https://doi.org/10.1016/j.orl.2025.107401","https://arxiv.org/abs/2502.19319",""),
+  P("journal","TRFD: A derivative-free trust-region method based on finite differences for composite nonsmooth optimization","D. Davar, G.N. Grapiglia","SIAM Journal on Optimization 35, 1792–1821 (2025)","https://doi.org/10.1137/24m1701587","https://arxiv.org/abs/2410.09165","https://optimization-online.org/2024/10/trfd-a-derivative-free-trust-region-method-based-on-finite-differences-for-composite-nonsmooth-optimization/","https://github.com/danadavar/TRFD"),
+  P("journal","First and zeroth-order implementations of the regularized Newton method with lazy approximated Hessians","N. Doikov, G.N. Grapiglia","Journal of Scientific Computing 103, 32 (2025)","https://doi.org/10.1007/s10915-025-02842-z","https://arxiv.org/abs/2309.02412",""),
+  P("journal","Universal nonmonotone line search method for nonconvex multiobjective optimization problems with convex constraints","M.E. Pinheiro, G.N. Grapiglia","Computational & Applied Mathematics 44, 56 (2025)","https://doi.org/10.1007/s40314-024-03018-5","https://arxiv.org/abs/2411.09466","https://optimization-online.org/2024/11/universal-nonmonotone-line-search-method-for-nonconvex-multiobjective-optimization-problems-with-convex-constraints/"),
+  P("journal","Worst-case evaluation complexity of a derivative-free quadratic regularization method","G.N. Grapiglia","Optimization Letters 18, 195–213 (2024)","https://doi.org/10.1007/s11590-023-01984-z","","https://optimization-online.org/2022/07/8999/"),
+  P("journal","Adaptive third-order methods for composite convex optimization","G.N. Grapiglia, Yu. Nesterov","SIAM Journal on Optimization 33, 1855–1883 (2023)","https://doi.org/10.1137/22m1480872","https://arxiv.org/abs/2202.12730","https://optimization-online.org/2022/02/8809/"),
+  P("journal","Worst-case evaluation complexity of a quadratic penalty method for nonconvex optimization","G.N. Grapiglia","Optimization Methods & Software 38, 781–803 (2023)","https://doi.org/10.1080/10556788.2023.2189711","",""),
+  P("journal","Quadratic regularization methods with finite-difference gradient approximations","G.N. Grapiglia","Computational Optimization and Applications 85, 683–703 (2023)","https://doi.org/10.1007/s10589-022-00373-z","","https://optimization-online.org/2021/11/8665/"),
+  P("journal","A subgradient method with non-monotone line search","O.P. Ferreira, G.N. Grapiglia, E.M. Santos, J.C.O. Souza","Computational Optimization and Applications 84, 397–420 (2023)","https://doi.org/10.1007/s10589-022-00438-z","https://arxiv.org/abs/2204.10009",""),
+  P("journal","An adaptive Riemannian gradient method without function evaluations","G.N. Grapiglia, G.F.D. Stella","Journal of Optimization Theory and Applications 197, 1140–1160 (2023)","https://doi.org/10.1007/s10957-023-02227-y","","https://optimization-online.org/2022/04/8864/"),
+  P("journal","Tensor methods for finding approximate stationary points of convex functions","G.N. Grapiglia, Yu. Nesterov","Optimization Methods & Software 37, 605–638 (2022)","https://doi.org/10.1080/10556788.2020.1818082","https://arxiv.org/abs/1907.07053","https://optimization-online.org/2019/07/7286/"),
+  P("journal","A cubic regularization of Newton’s method with finite difference Hessian approximations","G.N. Grapiglia, M.L.N. Gonçalves, G.N. Silva","Numerical Algorithms 90, 607–630 (2022)","https://doi.org/10.1007/s11075-021-01200-y","","https://optimization-online.org/2021/09/8590/"),
+  P("journal","An adaptive trust-region method without function evaluations","G.N. Grapiglia, G.F.D. Stella","Computational Optimization and Applications 82, 31–60 (2022)","https://doi.org/10.1007/s10589-022-00356-0","","https://optimization-online.org/2022/02/8787/"),
+  P("journal","On inexact solution of auxiliary problems in tensor methods for convex optimization","G.N. Grapiglia, Yu. Nesterov","Optimization Methods & Software 36, 145–170 (2021)","https://doi.org/10.1080/10556788.2020.1731749","https://arxiv.org/abs/1907.13023","https://optimization-online.org/2019/07/7319/"),
+  P("journal","On the complexity of an augmented Lagrangian method for nonconvex optimization","G.N. Grapiglia, Y. Yuan","IMA Journal of Numerical Analysis 41, 1546–1568 (2021)","https://doi.org/10.1093/imanum/draa021","https://arxiv.org/abs/1906.05622","https://optimization-online.org/2019/06/7249/"),
+  P("journal","A generalized worst-case complexity analysis for non-monotone line searches","G.N. Grapiglia, E.W. Sachs","Numerical Algorithms 87, 779–796 (2021)","https://doi.org/10.1007/s11075-020-00987-6","https://arxiv.org/abs/1911.06072","https://optimization-online.org/2019/11/7471/"),
+  P("journal","Worst-case evaluation complexity of derivative-free nonmonotone line search methods for solving nonlinear systems of equations","G.N. Grapiglia, F. Chorobura","Computational & Applied Mathematics 40, 259 (2021)","https://doi.org/10.1007/s40314-021-01621-4","","https://optimization-online.org/2021/08/8546/"),
+  P("journal","A subspace version of the Wang–Yuan augmented Lagrangian-trust region method for equality constrained optimization","C.M. Costa, G.N. Grapiglia","Applied Mathematics and Computation 387, 124861 (2020)","https://doi.org/10.1016/j.amc.2019.124861","",""),
+  P("journal","Tensor methods for minimizing convex functions with Hölder continuous higher-order derivatives","G.N. Grapiglia, Yu. Nesterov","SIAM Journal on Optimization 30, 2750–2779 (2020)","https://doi.org/10.1137/19m1259432","https://arxiv.org/abs/1904.12559","https://optimization-online.org/2019/04/7181/"),
+  P("journal","Improved optimization methods for image registration problems","K. Chen, G.N. Grapiglia, J. Yuan, D. Zhang","Numerical Algorithms 80, 305–336 (2019)","https://doi.org/10.1007/s11075-018-0486-2","",""),
+  P("journal","Accelerated regularized Newton methods for minimizing composite convex functions","G.N. Grapiglia, Yu. Nesterov","SIAM Journal on Optimization 29, 77–99 (2019)","https://doi.org/10.1137/17m1142077","",""),
+  P("journal","Regularized Newton methods for minimizing functions with Hölder continuous Hessians","G.N. Grapiglia, Yu. Nesterov","SIAM Journal on Optimization 27, 478–506 (2017)","https://doi.org/10.1137/16m1087801","",""),
+  P("journal","On the worst-case evaluation complexity of non-monotone line search algorithms","G.N. Grapiglia, E.W. Sachs","Computational Optimization and Applications 68, 555–577 (2017)","https://doi.org/10.1007/s10589-017-9928-3","",""),
+  P("journal","A derivative-free trust-region algorithm for composite nonsmooth optimization","G.N. Grapiglia, J. Yuan, Y. Yuan","Computational & Applied Mathematics 35, 475–499 (2016)","https://doi.org/10.1007/s40314-014-0201-4","",""),
+  P("journal","On the worst-case complexity of nonlinear stepsize control algorithms for convex unconstrained optimization","G.N. Grapiglia, J. Yuan, Y. Yuan","Optimization Methods & Software 31, 591–604 (2016)","https://doi.org/10.1080/10556788.2015.1130129","",""),
+  P("journal","Nonlinear stepsize control algorithms: complexity bounds for first- and second-order optimality","G.N. Grapiglia, J.Y. Yuan, Y. Yuan","Journal of Optimization Theory and Applications 171, 980–997 (2016)","https://doi.org/10.1007/s10957-016-1007-x","",""),
+  P("journal","On the convergence and worst-case complexity of trust-region and regularization methods for unconstrained optimization","G.N. Grapiglia, J. Yuan, Y. Yuan","Mathematical Programming 152, 491–520 (2015)","https://doi.org/10.1007/s10107-014-0794-9","",""),
+  P("journal","A subspace version of the Powell–Yuan trust-region algorithm for equality constrained optimization","G.N. Grapiglia, J. Yuan, Y. Yuan","Journal of the Operations Research Society of China 1, 425–451 (2013)","https://doi.org/10.1007/s40305-013-0029-4","","")
+];
+
+const esc = s => String(s).replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+
+document.getElementById("courses").innerHTML = courses.length ? courses.map(c => `
+  <li><span class="c-title"><span class="c-code">${esc(c.code||"")}</span>${c.url ? `<a href="${esc(c.url)}">${esc(c.title)}</a>` : esc(c.title)}</span>
+  <span class="c-term">${esc(c.term)}</span>
+  <span class="c-meta">${esc(c.level)}</span></li>`).join("") : `<li class="c-meta">Course list coming soon.</li>`;
+
+document.getElementById("talks-list").innerHTML = talks.map(t => `
+  <li><span class="t-title"><a href="${esc(t.url)}">${esc(t.title)}</a>${t.pt ? '<span class="lang">in Portuguese</span>' : ''}</span>
+  <span class="t-date">${esc(t.date)}</span>
+  <span class="t-meta">${esc(t.event)}</span></li>`).join("");
+
+const groups = [["preprint","Preprints"],["journal","Articles in Journals"]];
+const link = (url, label) => url ? `<a href="${esc(url)}">${esc(label)}</a>` : "";
+document.getElementById("pubs").innerHTML = groups.filter(([t]) => papers.some(p => p.type === t)).map(([t, name]) => `
+  <h3 class="yr" id="${t}s">${esc(name)}</h3>
+  ${t === "journal" ? '<ol class="pubs" reversed>' : '<ul class="pubs bullets">'}${papers.filter(p => p.type === t).map(p => `
+    <li><span class="p-title">${esc(p.title)}</span>
+      <span class="p-auth">${esc(p.authors)}</span>
+      <span class="p-venue">${esc(p.venue)}</span>
+      <span class="p-links">${link(p.journal,"Journal")}${link(p.arxiv,"arXiv")}${p.arxiv ? "" : link(p.oo,"Optimization Online")}${link(p.code,"Code")}</span>
+    </li>`).join("")}${t === "journal" ? "</ol>" : "</ul>"}`).join("");
+}
+</script>
+</body>
+</html>
